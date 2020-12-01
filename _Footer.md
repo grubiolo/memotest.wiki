@@ -1,1 +1,1 @@
-# [CUBO MAGICO COMUNICACIONES](https://cubomagico.net.ar/)
+[CUBO MAGICO COMUNICACIONES](https://cubomagico.net.ar/)
